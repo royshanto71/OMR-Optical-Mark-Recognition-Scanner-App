@@ -22,7 +22,8 @@ export default function RootLayout({
         <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet" />
       </head>
       <body className={cn("min-h-screen bg-background font-body antialiased")}>
-        <div className="relative flex min-h-screen flex-col">
+        <div className="relative flex min-h-dvh flex-col">
+          <div className="fixed top-0 left-0 z-[-1] h-full w-full bg-cover bg-center bg-no-repeat" />
             <Header />
             <main className="flex-1">{children}</main>
         </div>

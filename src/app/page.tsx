@@ -7,7 +7,7 @@ import { RecentScansTable } from "@/components/recent-scans-table";
 export default function DashboardPage() {
   return (
     <div className="container mx-auto py-8 px-4 sm:px-6 lg:px-8">
-      <div className="flex items-center justify-between space-y-2 mb-8">
+      <div className="flex flex-col sm:flex-row items-start sm:items-center justify-between space-y-4 sm:space-y-0 mb-8">
         <h1 className="text-3xl font-bold tracking-tight">Dashboard</h1>
         <div className="flex items-center space-x-2">
           <Button asChild>
